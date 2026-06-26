@@ -13,3 +13,7 @@ Clona el repositorio y explora los archivos.
 ## Contribuciones
 
 Las contribuciones son bienvenidas. Por favor abre un issue antes de enviar un PR.
+
+## Licencia
+
+MIT
